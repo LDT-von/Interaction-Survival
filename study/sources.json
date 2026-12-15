@@ -1,0 +1,44 @@
+[
+  {
+    "name": "til.tsv",
+    "source": "https://gdc.cancer.gov/about-data/publications/tilmap",
+    "url": "https://api.gdc.cancer.gov/data/bb07f3ec-da93-4f31-825a-263505b161de",
+    "bytes": 5727543,
+    "sha256": "9b1eef349658b82174294543f0906022e5c930d17a639ad1822b271b35358c04"
+  },
+  {
+    "name": "patterns.csv",
+    "source": "https://gdc.cancer.gov/about-data/publications/tilmap",
+    "url": "https://api.gdc.cancer.gov/data/9f533e19-86c1-4501-a049-22d183cb013c",
+    "bytes": 218543,
+    "sha256": "046c715375a09b35f19b8cf5e324e8e8a87f6074cfaeb46ec2df84de3e4a6e03"
+  },
+  {
+    "name": "cdr.xlsx",
+    "source": "https://gdc.cancer.gov/about-data/publications/pancanatlas",
+    "url": "https://api.gdc.cancer.gov/data/1b5f413e-a8d1-4d10-92eb-7c4ae739ed81",
+    "bytes": 2945129,
+    "sha256": "ea594c0fbb6731477c7ac511fab449ca9c38b0d42d269591ed9f5c4090e75a5a"
+  },
+  {
+    "name": "signatures.tsv.gz",
+    "source": "https://gdc.cancer.gov/about-data/publications/panimmune",
+    "url": "https://api.gdc.cancer.gov/data/80a82092-161d-4615-9d96-e858f113618d",
+    "bytes": 7920895,
+    "sha256": "823facbfe0a9301e737268e11f7d5654bf07ab002fa6cf9f0c5a1601f6e0cd54"
+  },
+  {
+    "name": "definitions.xlsx",
+    "source": "https://gdc.cancer.gov/about-data/publications/panimmune",
+    "url": "https://api.gdc.cancer.gov/data/9b174979-fe97-48bc-9e97-9384b0519f03",
+    "bytes": 98670,
+    "sha256": "8467634278ca461ec7d0512f9935c0b17faad844e3543bba70ebc9cc704dda1e"
+  },
+  {
+    "name": "purity.txt",
+    "source": "https://gdc.cancer.gov/about-data/publications/pancanatlas",
+    "url": "https://api.gdc.cancer.gov/data/4f277128-f793-4354-a13d-30cc7fe9f6b5",
+    "bytes": 901812,
+    "sha256": "f430a975433d82e0098d7405619d4f12a0c765fcd97e7d63cc9b1de7f2d763cd"
+  }
+]

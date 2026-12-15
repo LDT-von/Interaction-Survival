@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "task6-surv"
+version = "0.2.0"
+description = "Trainable binary-target information decomposition and censored interaction tests"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.1"]
+readme = "README.md"
+
+[project.optional-dependencies]
+stats = ["numpy>=1.24","scipy>=1.10"]
+test = ["numpy>=1.24","scipy>=1.10","pytest>=7","pandas>=2","openpyxl>=3.1","threadpoolctl>=3.2"]
+study = ["numpy>=1.24","scipy>=1.10","pandas>=2.0","openpyxl>=3.1","threadpoolctl>=3.2","requests>=2.31"]
+
+[tool.setuptools]
+packages = ["task6_surv"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests","blca_patch/checks"]
+addopts = "-p no:cacheprovider"
